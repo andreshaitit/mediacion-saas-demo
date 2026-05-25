@@ -1,4 +1,5 @@
 import { AppSidebar } from '@/components/layout/sidebar'
+import { ToasterClient } from '@/components/layout/toaster'
 
 export default function DemoLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -20,6 +21,7 @@ export default function DemoLayout({ children }: { children: React.ReactNode }) 
           {children}
         </main>
       </div>
+      <ToasterClient />
     </div>
   )
 }
