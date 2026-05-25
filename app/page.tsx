@@ -99,13 +99,6 @@ export default function LandingPage() {
           >
             Explorar demo <ArrowRight size={16} />
           </Link>
-          <a
-            href="https://github.com"
-            target="_blank" rel="noopener noreferrer"
-            style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '14px 28px', borderRadius: 14, border: '1px solid var(--border)', color: 'var(--foreground)', fontSize: 15, fontWeight: 500, textDecoration: 'none', background: 'var(--card)' }}
-          >
-            <Github size={16} /> Ver código
-          </a>
         </div>
 
         {/* Tech stack */}
